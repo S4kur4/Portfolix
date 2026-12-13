@@ -18,7 +18,8 @@
       "CFBundleDisplayName": "Portfolix",
       "CFBundleVersion": "30",
       "NSMicrophoneUsageDescription": "Portfolix 需要使用麦克风进行 AI 投研语音输入。",
-      "NSSpeechRecognitionUsageDescription": "Portfolix 需要使用系统语音识别将你的口述内容转为文字。"
+      "NSSpeechRecognitionUsageDescription": "Portfolix 需要使用系统语音识别将你的口述内容转为文字。",
+      "SUPublicEDKey": "BX7U6Nmwk+IBB5lluFk8rJ3KFopJfeYJS7DFOR+wqZM="
     }
   }
 }

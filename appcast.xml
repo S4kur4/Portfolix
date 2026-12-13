@@ -4,7 +4,7 @@
         <title>Portfolix</title>
         <item>
             <title>0.2.0</title>
-            <pubDate>Sun, 13 Dec 2026 11:48:00 +0800</pubDate>
+            <pubDate>Sun, 13 Dec 2026 11:54:00 +0800</pubDate>
             <link>https://github.com/S4kur4/Portfolix/releases/tag/v0.2.0</link>
             <sparkle:version>30</sparkle:version>
             <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
@@ -32,7 +32,7 @@
 
 Build 30 · Apple Silicon · macOS 13+
 ]]></description>
-            <enclosure url="https://github.com/S4kur4/Portfolix/releases/download/v0.2.0/Portfolix-0.2.0-arm64.dmg" length="21328691" type="application/octet-stream" sparkle:edSignature="vk580SlIFAmNrztKxHDasDvtqdVuy2a4FXHBjoOwnCX9M963iljPa76tV53oyH15M8R81y9mMWHu8xWhXGb5Dw=="/>
+            <enclosure url="https://github.com/S4kur4/Portfolix/releases/download/v0.2.0/Portfolix-0.2.0-arm64.dmg" length="21328742" type="application/octet-stream" sparkle:edSignature="xv0/rePIP2MTXgmHS0KM/Lgeqc62qLxU9JCnH/HyIYbSjkSQrgQRI4pNUq3PAdPcTHA4Jsy4Y8x1ZlpMG85ZCA=="/>
         </item>
 
         <item>

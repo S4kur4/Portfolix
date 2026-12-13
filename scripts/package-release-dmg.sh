@@ -176,6 +176,8 @@ cat >"$APP_CONTENTS/Info.plist" <<PLIST
   <string>Portfolix 需要使用麦克风进行 AI 投研语音输入。</string>
   <key>NSSpeechRecognitionUsageDescription</key>
   <string>Portfolix 需要使用系统语音识别将你的口述内容转为文字。</string>
+  <key>SUPublicEDKey</key>
+  <string>$UPDATE_PUBLIC_KEY</string>
 </dict>
 </plist>
 PLIST
