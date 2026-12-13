@@ -1,0 +1,24 @@
+{
+  "name": "Portfolix",
+  "slug": "portfolix",
+  "identifier": "app.portfolix.mac",
+  "version": "0.2.0",
+  "copyright": "Copyright © 2026 S4kur4. All rights reserved.",
+  "main": "./cmd/portfolix",
+  "out": "build",
+  "updates": {
+    "github": "S4kur4/Portfolix",
+    "publicKey": "BX7U6Nmwk+IBB5lluFk8rJ3KFopJfeYJS7DFOR+wqZM="
+  },
+  "macos": {
+    "minimumSystemVersion": "13.0",
+    "entitlements": "Support/Portfolix.entitlements",
+    "infoPlist": {
+      "CFBundleDevelopmentRegion": "zh_CN",
+      "CFBundleDisplayName": "Portfolix",
+      "CFBundleVersion": "30",
+      "NSMicrophoneUsageDescription": "Portfolix 需要使用麦克风进行 AI 投研语音输入。",
+      "NSSpeechRecognitionUsageDescription": "Portfolix 需要使用系统语音识别将你的口述内容转为文字。"
+    }
+  }
+}

@@ -1,5 +1,7 @@
 .build/
 .swiftpm/
+.mygo/
+build/
 .DS_Store
 dist/
 release/

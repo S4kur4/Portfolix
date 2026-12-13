@@ -1,0 +1,24 @@
+// Separable vertical 1D Gaussian blur pass for Portfolix v0.2.0 Hero Chart neon glow.
+// Completes the 2D Gaussian convolution started by neon_glow_h.kage and applies soft intensity scaling.
+
+package main
+
+var Sigma float
+var Step float
+var Slope float
+
+func LayerEffect(pos vec2) vec4 {
+	s := max(Sigma, 0.5)
+	st := max(Step, 0.5)
+	inv2s2 := 1.0 / (2.0 * s * s)
+	acc := vec4(0)
+	wsum := 0.0
+	for i := -12; i <= 12; i++ {
+		d := float(i) * st
+		w := exp(-d * d * inv2s2)
+		acc += layerSample(pos + vec2(0.0, d)) * w
+		wsum += w
+	}
+	out := (acc / max(wsum, 0.0001)) * Slope
+	return clamp(out, vec4(0), vec4(1))
+}
