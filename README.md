@@ -3,8 +3,8 @@
 
   <h1>Portfolix</h1>
 
-  <p><strong>把散落在各券商、基金 App 与交易所的资产汇聚于一处——本地优先、纯 Go 原生渲染的 macOS 全局投资驾驶舱与 AI 投研工作台。</strong></p>
-  <p><em>A local-first, pure-Go native macOS portfolio cockpit that unifies stocks, funds, crypto, and multi-currency cash across brokers and exchanges—with global analytics, risk guardrails, and portfolio-wide AI research.</em></p>
+  <p><strong>把散落在各券商、基金 App 与交易所的资产汇聚于一处——基于纯 Go 与 Metal GPU 渲染的本地优先 macOS 全局投资驾驶舱与 AI 投研工作台。</strong></p>
+  <p><em>A local-first, GPU-rendered macOS portfolio cockpit built in pure Go—unifying stocks, funds, crypto, and multi-currency cash across brokers and exchanges with global analytics, risk guardrails, and portfolio-wide AI research.</em></p>
 
   <p>
     <code>macOS 13+</code> · <code>Apple Silicon &amp; Intel</code> · <code>Pure Go + MyGo</code> · <code>Local-First</code> · <code>PolyForm Noncommercial 1.0.0</code>
@@ -21,7 +21,7 @@
 
 对个人投资者而言，资产往往分散在多个基金 App、境内/境外券商、加密交易所与多币种现金账户中。每个平台都只能看到冰山一角，想知道**全局总资产、大类与币种占比、真实收益与回撤、跨渠道叠加风险**时，往往只能手动拼 Excel。
 
-**Portfolix** 不替代券商下单，而是用一款克制、轻快的原生 macOS 应用，把分散在各处的全部持仓收拢到一个统一的全局视图里——既能一眼看清全景资产与风险边界，也让 AI 能真正站在**全组合视角**为你做投研分析。
+**Portfolix** 不替代券商下单，而是作为一款克制、轻快的 macOS 桌面应用，把分散在各处的全部持仓收拢到一个统一的全局视图里——既能一眼看清全景资产与风险边界，也让 AI 能真正站在**全组合视角**为你做投研分析。
 
 <div align="center">
   <img src="/Resources/Screenshot-1.png?raw=true" alt="Portfolix 资产总览" width="760" />
@@ -44,10 +44,10 @@
 
 ## 技术架构与致谢
 
-Portfolix `v0.2.0` 基于 **[MyGo](https://github.com/egoist/mygo)** 框架采用**纯 Go（`CGO_ENABLED=0`）原生 GPU UI** 全面重构——不依赖 Electron 或 WebView，界面与金融图表均由 Metal GPU 直接绘制，冷启动迅速、内存与 CPU 占用极低；本地持久化采用纯 Go SQLite，语音输入通过 `purego` 调用 macOS 原生端侧语音识别能力，并内置独立只读 MCP 服务与后台行情更新登录项。
+Portfolix `v0.2.0` 基于 **[MyGo](https://github.com/egoist/mygo)** 框架采用**纯 Go（`CGO_ENABLED=0`）+ Metal GPU UI** 全面重构——不依赖 Electron 或 WebView，界面与金融图表均由 GPU 直接绘制，冷启动迅速、内存与 CPU 占用极低；本地持久化采用纯 Go SQLite，语音输入通过 `purego` 调用 macOS 端侧语音识别，并内置独立只读 MCP 服务与后台行情更新登录项。
 
 特别致谢以下开源项目：
-- **[MyGo](https://github.com/egoist/mygo)**（by [@egoist](https://github.com/egoist)）——支撑了 Portfolix `v0.2.0` 全部纯 Go 原生桌面 UI、GPU 渲染与应用内更新能力。
+- **[MyGo](https://github.com/egoist/mygo)**（by [@egoist](https://github.com/egoist)）——支撑了 Portfolix `v0.2.0` 全部纯 Go 桌面 UI、Metal GPU 渲染与应用内更新能力。
 - **[modernc.org/sqlite](https://gitlab.com/cznic/sqlite)**、**[purego](https://github.com/ebitengine/purego)**、**[shopspring/decimal](https://github.com/shopspring/decimal)**——分别支撑了零 CGO 本地账本、本机语音桥接与高精度十进制计算。
 
 ---
@@ -103,13 +103,13 @@ Portfolix 名称、Logo、App Icon 与品牌资产不随代码自动授予商标
 
 [中文](#portfolix) | **English** · [Download Latest Release](https://github.com/S4kur4/Portfolix/releases)
 
-> **A local-first, pure-Go native macOS portfolio cockpit that unifies stocks, funds, crypto, and multi-currency cash across brokers and exchanges—with global analytics, risk guardrails, and portfolio-wide AI research.**
+> **A local-first, GPU-rendered macOS portfolio cockpit built in pure Go—unifying stocks, funds, crypto, and multi-currency cash across brokers and exchanges with global analytics, risk guardrails, and portfolio-wide AI research.**
 
 ## Why Portfolix
 
 Individual investors rarely hold everything in one place. Mutual funds, domestic/offshore equities, crypto exchanges, and multi-currency cash are scattered across apps—leaving no clean way to see true net worth, real drawdown, or overlapping cross-account risks without fragile spreadsheets.
 
-**Portfolix** brings all your holdings into one calm, fast, natively rendered macOS cockpit so you can monitor portfolio-wide performance and risk at a glance, and let AI reason over your **entire** portfolio on demand.
+**Portfolix** brings all your holdings into one calm, fast, GPU-rendered macOS desktop app so you can monitor portfolio-wide performance and risk at a glance, and let AI reason over your **entire** portfolio on demand.
 
 ## Core Capabilities
 
@@ -120,10 +120,10 @@ Individual investors rarely hold everything in one place. Mutual funds, domestic
 
 ## Architecture & Acknowledgements
 
-Portfolix `v0.2.0` is rebuilt in **Pure Go (`CGO_ENABLED=0`)** using **[MyGo](https://github.com/egoist/mygo)**'s native GPU UI—no Electron or WebView overhead, with Metal-rendered views and charts, instant startup, and low memory usage. Persistence runs on pure-Go SQLite, on-device macOS dictation is bridged in-process via `purego`, and read-only MCP and scheduled quote refresh run as lightweight companion binaries.
+Portfolix `v0.2.0` is rebuilt in **Pure Go (`CGO_ENABLED=0`)** on **[MyGo](https://github.com/egoist/mygo)**—no Electron or WebView overhead, with Metal GPU-rendered views and charts, instant startup, and low memory usage. Persistence runs on pure-Go SQLite, on-device macOS dictation is bridged in-process via `purego`, and read-only MCP and scheduled quote refresh run as lightweight companion binaries.
 
 Special thanks to:
-- **[MyGo](https://github.com/egoist/mygo)** (by [@egoist](https://github.com/egoist)) — powering Portfolix `v0.2.0`'s entire pure-Go native UI, Metal rendering, and signed in-app updater.
+- **[MyGo](https://github.com/egoist/mygo)** (by [@egoist](https://github.com/egoist)) — powering Portfolix `v0.2.0`'s pure-Go desktop UI, Metal GPU rendering, and signed in-app updater.
 - **[modernc.org/sqlite](https://gitlab.com/cznic/sqlite)**, **[purego](https://github.com/ebitengine/purego)**, and **[shopspring/decimal](https://github.com/shopspring/decimal)** — enabling our zero-CGO local ledger, native speech bridge, and exact decimal arithmetic.
 
 ## Getting Started
