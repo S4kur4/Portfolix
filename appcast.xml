@@ -3,6 +3,39 @@
     <channel>
         <title>Portfolix</title>
         <item>
+            <title>0.2.0</title>
+            <pubDate>Sun, 13 Dec 2026 11:48:00 +0800</pubDate>
+            <link>https://github.com/S4kur4/Portfolix/releases/tag/v0.2.0</link>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Portfolix v0.2.0
+
+## 更新内容
+
+- 全新纯 Go + MyGo 原生 GPU 架构：基于 MyGo 采用纯 Go 原生渲染全部界面与金融图表，启动更快、内存与 CPU 占用更低。
+- 四套全新主题 × 浅/深色外观：支持紫晶、纸墨、冰蓝、琥珀配色，以及浅色、深色与跟随系统外观切换。
+- 驾驶舱与图表精修：升级 30 日总资产趋势图、收益与回撤双区图、盈亏日历、持仓占比与投资云图；全应用弹窗与设置页精简降噪。
+- AI 投研与端侧语音升级：支持 DeepSeek 模型列表自动刷新、6 家联网搜索引擎、消息划选/右键复制与 macOS 原生端侧语音听写。
+- 平滑升级与内置更新：完整保留并自动迁移 v0.1.x 本地 SQLite 账本与显示偏好；内置 Ed25519 签名应用内更新（设置 → 关于），系统支持下探至 macOS 13.0+。
+- 许可协议更新：自 v0.2.0 起采用 PolyForm Noncommercial License 1.0.0（个人与非商业用途免费，禁止商用与售卖）。
+
+## What's New
+
+- Rebuilt in pure Go with MyGo native GPU UI for faster cold starts, lower memory/CPU footprint, and smooth Metal-rendered charts.
+- Added 4 curated themes (Amethyst, Paper, Ice, Amber) with Light, Dark, and System appearance switching.
+- Refined Overview, 30-day trend, dual-pane Returns & Drawdown chart, P&L Calendar, Investment Cloud, and streamlined settings and modal copy.
+- Upgraded AI Insights with automatic DeepSeek model refresh, 6 web search providers, selectable/copyable messages, and on-device macOS voice dictation.
+- Seamless migration from existing v0.1.x SQLite ledgers and preferences, built-in Ed25519-signed in-app updates (Settings → About), and macOS 13.0+ support.
+- Starting with v0.2.0, Portfolix is licensed under PolyForm Noncommercial License 1.0.0 (free for personal and noncommercial use; commercial use and resale prohibited).
+
+Build 30 · Apple Silicon · macOS 13+
+]]></description>
+            <enclosure url="https://github.com/S4kur4/Portfolix/releases/download/v0.2.0/Portfolix-0.2.0-arm64.dmg" length="21328691" type="application/octet-stream" sparkle:edSignature="vk580SlIFAmNrztKxHDasDvtqdVuy2a4FXHBjoOwnCX9M963iljPa76tV53oyH15M8R81y9mMWHu8xWhXGb5Dw=="/>
+        </item>
+
+        <item>
             <title>0.1.15</title>
             <pubDate>Sat, 28 Nov 2026 23:17:43 +0800</pubDate>
             <link>https://github.com/S4kur4/Portfolix/releases</link>
